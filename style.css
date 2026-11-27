@@ -192,6 +192,70 @@ body.no-scroll {
     /* кнопка «занята», нажимать нельзя */
 }
 
+/* ---- Заголовки разделов ---- */
+.section__title {
+    font-size: 32px;
+    color: #3b2a20;
+    text-align: center;
+}
+
+.section__subtitle {
+    margin-top: 8px;
+    color: #7a6355;
+    text-align: center;
+}
+
+/* ---- Меню: сетка карточек ---- */
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+    max-width: 1100px;
+    margin: 32px auto 0;
+    /* сверху 32px, по бокам авто = по центру */
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 24px;
+    text-align: center;
+    background: #fff;
+    border: 1px solid #eadfd6;
+    border-radius: 12px;
+    transition: transform 0.2s, box-shadow 0.2s;
+    /* плавность для hover */
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    /* карточка чуть приподнимается */
+    box-shadow: 0 8px 20px rgba(59, 42, 32, 0.12);
+}
+
+.card__icon {
+    font-size: 40px;
+}
+
+.card__title {
+    font-size: 20px;
+    color: #3b2a20;
+}
+
+.card__text {
+    flex-grow: 1;
+    /* растягивается, цены встают на одну линию */
+    font-size: 14px;
+    color: #7a6355;
+}
+
+.card__price {
+    font-size: 18px;
+    font-weight: bold;
+    color: #3b2a20;
+}
+
 /* ---- Телефон ---- */
 @media (max-width: 768px) {
     .burger {
