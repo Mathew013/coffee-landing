@@ -256,6 +256,68 @@ body.no-scroll {
     color: #3b2a20;
 }
 
+/* ---- Раздел с другим фоном ---- */
+.section--alt {
+    background: #f5ede6;
+}
+
+/* ---- О нас ---- */
+.about {
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    /* картинке 2 доли, тексту 3 */
+    gap: 40px;
+    align-items: center;
+    /* по центру по вертикали */
+    max-width: 1100px;
+    margin: 32px auto 0;
+}
+
+.about__image {
+    aspect-ratio: 16 / 10;
+    /* пропорции 16:10 при любой ширине */
+    border-radius: 12px;
+    background: linear-gradient(135deg, #5a4030, #c8a27c);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 80px;
+}
+
+.about__content {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    line-height: 1.6;
+    /* межстрочный интервал: текст легче читать */
+    color: #3b2a20;
+}
+
+.about__facts {
+    list-style: none;
+    /* убираем точки у списка */
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-top: 8px;
+}
+
+.about__facts li {
+    padding: 16px;
+    text-align: center;
+    font-size: 14px;
+    color: #7a6355;
+    background: #fff;
+    border-radius: 12px;
+}
+
+.about__facts strong {
+    display: block;
+    /* цифра на отдельной строке */
+    font-size: 24px;
+    color: #3b2a20;
+}
+
 /* ---- Телефон ---- */
 @media (max-width: 768px) {
     .burger {
@@ -278,5 +340,11 @@ body.no-scroll {
     .nav.open {
         display: flex;
         /* когда есть класс open — меню видно */
+    }
+
+    .about {
+        grid-template-columns: 1fr;
+        /* на телефоне одна колонка */
+        gap: 24px;
     }
 }
